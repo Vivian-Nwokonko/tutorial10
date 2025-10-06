@@ -1,0 +1,41 @@
+nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    list-style-type: none;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+}
+ nav li:nth-child(1) {
+    border-bottom: 1px solid black;
+    padding-bottom: 5px;
+}
+nav li:hover {
+    border-bottom: 1px solid black;
+    padding-bottom: 5px;
+}
+
+footer {
+    padding: 150px 200px;
+}
+footer ul {
+    display: flex;
+    gap: 4rem;
+    list-style-type: none;
+    font-size: x-large;
+    padding-top: 50px;
+}
+footer a {
+    color: black;
+}

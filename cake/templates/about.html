@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static "css/haboutus.css" %}">
+{% endblock %}
+
+
+{% block content %}
+
+    <div class="pot">
+        <img src="{% static "img/hsecond1.avif" %}" alt="">
+    </div>
+    <div class="hero">
+        <div class="hero1">
+            <h1>About Hobart</h1>
+            <p>Our approach to modern ceramics pulls inspiration from a number of different places. Our roots are in the traditional<br> and rustic clay working of central Europe, but we’ve been informed by ceramic works from as far afield as South America and Korea.</p><br>
+            <p>We founded Hobart in the hopes of sharing our passion for high-quality, visually stunning ceramic works with the world.<br> From our California-based workshop, we create new designs which we ship globally.</p><br>        
+            <p>Take a look at our collection of handcrafted good, and see if you can find something that really speaks to you.</p>
+        </div>
+        <div class="hero2">
+            <div><img src="{% static "img/hsecond2.avif" %}" alt=""></div>
+            <div><img src="{% static "img/hsecond3.avif" %}" alt=""></div>
+        </div>
+    </div>
+    <div class="about">
+        <div class="about1">
+            <h2>Awards</h2>
+        <p>Project management is the responsibility of a project manager. This individual seldom participates directly in the activities that produce the end result</p>
+        </div>
+        <div class="about2">
+            <p>Design Magazine Gold Medal</p>
+            <p class="date">Jan 2019</p>
+            <p>Interiors and Home Rising Star</p>
+            <p class="date">May 2018</p>
+            <p>Home, Garden and Family Editor’s Pick</p>
+            <p class="date">Mar 2017</p> 
+        </div>
+    </div>
+    <div class="img">
+        <div class="img1"><img src="{% static "img/hsecond4.avif" %}" alt=""></div>
+        <div class="img2"><img src="{% static "img/hsecond5.avif" %}" alt=""></div>
+    </div>
+    <div class="text">
+        <h1>“I’ve always been really happy with my Hobart products - they’re as beautiful as they are practical”</h1>
+        <p>Pope Martin</p>
+    </div>
+   
+
+
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static "css/hobart.css" %}">
+{% endblock %}
+
+
+{% block content %}
+
+    <div class="hand">
+        <h1>Handcrafted Home Decor</h1>
+    </div>
+    <div class="hero">
+        <div class="hero1">
+       <div>
+        {% for info in infos %}
+        <div>
+            <a href="#">
+                <img src="{{ info.image.url }}" alt="{{ info.name }}">
+                <p> {{ info.name }} <br> &dollar; {{ info.price }} </p>
+            </a>
+       </div>
+        {% endfor %}
+        </div>
+    </div>
+   
+    {% endblock %}

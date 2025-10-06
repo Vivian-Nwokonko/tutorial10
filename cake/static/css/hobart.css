@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ 
+.hand {
+    background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('../img/hobart.avif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 300px;
+    text-align: center;
+    color: white;
+    font-size: xx-large;
+    background-position: center;
+}
+.hero a, p {
+    text-align: center;
+    color: black;
+    text-decoration: none;
+    line-height: 1.5;
+    padding-top: 10px;
+}
+.hero a:hover {
+    filter: brightness(80%);
+    transition: filter 0.3s ease-in-out;    
+}
+.hero1 {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding-top: 100px;
+}
+.hero2 {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding: 30px;
+}
+.p01 {
+    letter-spacing: 20px;
+    font-size: small;
+    padding: 20px;
+}
+.fa-angle-left, .fa-angle-right {
+    font-size: larger; 
+    cursor: pointer;
+}

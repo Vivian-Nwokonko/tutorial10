@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.first {
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('../img/hsecond6.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 180px;
+    background-position: center;
+    color: white;
+    font-size: xx-large;
+}
+.second {
+    display: flex;
+    padding: 180px;
+    justify-content: space-between;
+    line-height: 1.5;
+    background-color: whitesmoke;
+}
+.sec1 {
+    width: 30%;
+}
+.sec1 h2 {
+    font-size: xx-large;
+    padding-bottom: 30px;
+}
+.sub {
+    display: flex;
+    gap: 5rem;
+    padding-top: 50px;
+}
